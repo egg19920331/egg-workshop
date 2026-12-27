@@ -1,0 +1,18 @@
+# Local preview and release output
+dist/
+*.zip
+
+# Dependencies and logs
+node_modules/
+*.log
+
+# Local environment files
+.env
+.env.*
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
